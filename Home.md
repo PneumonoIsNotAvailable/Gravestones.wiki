@@ -1,5 +1,6 @@
 # Welcome to the Gravestones Wiki!
 This is up-to-date as of Version 1.0.9
+
 Since the mod adds very little content in terms of items/blocks, this wiki is mostly just for explaining all the config options in more detail.
 
 ## Features
