@@ -36,9 +36,11 @@ Decay can be turned off entirely for a more forgiving experience, but note that 
 - **Time to Decay** _(amount of time, server-side)_
   - Allows setting the amount of time taken for a Gravestone to decay by one stage. Multiply this by 3 to get the total amount of time from spawning to breaking.
   - Can be set to any value within a very wide range, so Gravestones could even take real-life weeks to decay if you want.
+  - If you're editing the config file manually, the time is measured in ticks, so the number will likely be very large.
 - **Decay Time Measurement** _(in-game/real-life, server-side)_
   - Allows setting whether Gravestones decay over in-game time or real-life time.
   - Real-life time is more accurate, as it cannot be delayed by server lag, but in-game time will not pass if the server is down for any reason.
+  - If you're editing the config file manually, the accepted values are `REAL_TIME` and `TICKS`.
 
 ### Experience Configs
 - **Store Experience** _(true/false, server-side)_
@@ -53,6 +55,7 @@ Decay can be turned off entirely for a more forgiving experience, but note that 
   - Changes how the amount of experience kept on death is calculated.
     - Percentage settings simply let the player keep a percentage of their XP.
     - 'Vanilla' uses the vanilla algorithm, which gives you 7 XP points (the amount needed to go from level 0 to level 1) per level.
+  - If you're editing the config file manually, the accepted values are `ALL`, `THREE_QUARTERS`, `TWO_THIRDS`, `HALF`, `ONE_THIRD`, `ONE_QUARTER`, and `VANILLA`.
 - **Experience Decay** _(true/false, server-side)_
   - Enables or disables the gradual loss of stored experience as the grave decays.
   - If enabled, the original saved amount (determined by other configs such as Experience Kept) is divided by the decay stage to get the final amount (so, at Stage 1 you get 100%, Stage 2 only gives 50%, and Stage 3 is 33%).
@@ -81,3 +84,4 @@ Decay can be turned off entirely for a more forgiving experience, but note that 
   - Changes the time format format shown on the front of the Gravestone.
   - Can be set to DD/MM/YYYY, MM/DD/YYYY, or YYYY/MM/DD.
   - Is client-side, so this can be configured per player.
+  - If you're editing the config file manually, the accepted values are `DDMMYYYY`, `MMDDYYYY`, and `YYYYMMDD`
