@@ -1,0 +1,20 @@
+Up-to-date as of version 1.1.0
+
+# Commands
+All of Gravestones' commands branch from `/gravestones`.
+- `/gravestones getdata gravestone <pos>`
+  - Returns the contents stored inside the gravestone at the position, as NBT data.
+- `/gravestones getdata player <player>`
+  - Returns the previous 3 death locations in the player's file.
+  - If the player has died <3 times, non-existent deaths will be displayed as having occurred at 0,0,0.
+- `/gravestones getuuid <player>`
+  - Returns the UUID of the player. Useful for navigating recorded death files.
+- `/gravestones deaths view <death>`
+  - Returns the contents that were saved to a gravestone during a specific, as NBT data.
+  - `<death>` refers to a file location in the format `<UUID>/<time of death>.dat`.
+    - This is autofilled, so manually looking at the folder is not required.
+- `/gravestones deaths recover <death> <player>`
+  - Gives the contents that were saved to a gravestone during a specific death to the player specified.
+  - `<death>` refers to a file location in the format `<UUID>/<time of death>.dat`.
+      - This is autofilled, so manually looking at the folder is not required.
+  - `<player>` is optional, if not entered the contents will be given to the player executing the command.
