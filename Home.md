@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.1.0
+This is up-to-date as of Version 1.1.1
 
 # Welcome to the Gravestones Wiki!
 
@@ -26,7 +26,7 @@ For very simple features, it's possible to players to add support themselves if 
 See the [compatibility page](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Compatibility) for more detailed information.
 
 ### Translations
-At the time of writing, Gravestones currently only has full translations for English. Slightly outdated translations for simplified and traditional Chinese are available.
+At the time of writing, Gravestones currently only has full translations for English (and LOLCAT, but...). Slightly outdated translations for simplified and traditional Chinese are available.
 
 If you're able to translate Gravestones into a different language, please create a pull request and do so!
 Create a copy of the `en_us.json` file in the mod's asset folder, and rename it to the appropriate locale code (viewable on the [Minecraft Wiki](https://minecraft.wiki/w/Language)).

@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.0
+Up-to-date as of version 1.1.1
 
 # Compatibility
 Gravestones has built-in support for Trinkets, several Soulbound enchantment mods, and Spelunkery's recovery compass changes.
