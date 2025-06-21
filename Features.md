@@ -21,7 +21,7 @@ Up-to-date as of version 1.1.1
 - Craftable, non-functional versions of gravestones for building purposes.
 - Crafted with stone and stone slabs.
   - Can be smelted in a furnace to get decayed variants (like cracked stone bricks in vanilla).
-- Can be written on like signs, as well as dyed and "glow inked".
+- Can be written on like signs, as well as dyed, "glow inked", and waxed.
 - Can be disabled in configs.
 ### Commands
 - More detailed information is available on the [commands](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Commands) page.
