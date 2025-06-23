@@ -1,7 +1,7 @@
 Up-to-date as of version 1.1.1
 
 # Configs
-It's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/mod/modmenu).
+It's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
 However, if you need to manually edit the config file, this page has the values used.
 
 Some of these configs require server reloads or restarts when changed.
