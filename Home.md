@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.1.2
+This is up-to-date as of Version 1.1.3
 
 # Welcome to the Gravestones Wiki!
 
@@ -33,4 +33,4 @@ Create a copy of the `en_us.json` file [here](https://github.com/PneumonoIsNotAv
 Then simply go through all the English phrases and translate them.
 
 ### Dependencies
-Gravestones depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t), however this is included in the mod and does not need to be downloaded separately.
+Gravestones depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t).

@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.2
+Up-to-date as of version 1.1.3
 
 # Features
 ### Gravestones
