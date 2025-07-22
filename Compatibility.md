@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.3
+Up-to-date as of version 1.1.4
 
 # Compatibility
 Gravestones has built-in support for Trinkets, several Soulbound enchantment mods, and Spelunkery's recovery compass changes.
@@ -46,15 +46,14 @@ One is for the `gravestones:skips_gravestones` tags, and the other is for skippi
 If a mod adds custom slots, or some other data that should be stored in a gravestone, a `GravestoneDataType` should be registered with `GravestonesApi.registerDataType`.
 
 Gravestone data types require 3 methods.
-- `getDataToInsert(PlayerEntity)` is called when a new grave is created.
-  - It should take the relevant data from the player and save it as an NBT element, which it should then return.
+- `writeData(WriteView, PlayerEntity)` is called when a new grave is created.
+  - It should take the relevant data from the player and save it using the `WriteView`.
   - Vanilla inventory dropping still occurs after this is called, which means items/data should be removed from the player to prevent duplication.
   - If items are being saved, make sure to skip saving and removal of any items for which `GravestonesApi.shouldSkipItem(PlayerEntity, ItemStack)` returns true
-- `onBreak(World, BlockPos, int, NbtElement)` is called when a gravestone is broken, including when it is collected normally.
-  - It should read the data previously saved to the NBT element, and drop the contents on the floor.
-  - During normal gravestone collection, this is called **after** `onCollect`, at which point data should already have been removed.
-- `onCollect(PlayerEntity, int, NbtElement)` is called when a gravestone is collected by a player.
-  - It should read the data previously saved to the NBT element, and return the contents to the player.
+- `onBreak(ReadView, World, BlockPos, int)` is called when a gravestone is broken, except for when it is collected normally.
+  - It should read the previously saved data using the `ReadView`, and drop the contents on the floor.
+- `onCollect(ReadView, PlayerEntity, int)` is called when a gravestone is collected by a player.
+  - It should read the previously saved data using the `ReadView`, and return the contents to the player.
   - Where possible, contents should be put back in the same slot (or equivalent) as they were when the owner died.
   - The player collecting the gravestone might not be its owner, if Owner-Only Access is disabled in the configs or if commands have been used.
 
