@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.3
+Up-to-date as of version 1.1.4
 
 # Configs
 It's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
