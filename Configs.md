@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.4
+Up-to-date as of version 1.1.5
 
 # Configs
 It's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
@@ -7,7 +7,8 @@ However, if you need to manually edit the config file, this page has the values 
 Some of these configs require server reloads or restarts when changed.
 
 ### Decay Configs
-For an explanation of Gravestone decay, see the [decay](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features#decay) section of the features page.
+For an explanation of Gravestone decay, see the [decay](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features#decay)
+section of the features page.
 
 **Decay with Deaths** - (true/false)
 - Toggles whether gravestones decay as a result of subsequent deaths.
@@ -21,10 +22,15 @@ For an explanation of Gravestone decay, see the [decay](https://github.com/Pneum
 - If you're editing the config file manually, the time is measured in ticks.
 
 **Decay Time Type** - (ticks/real time)
-- Controls whether gravestone age is measured through the amount of ticks that have passed on the server, or through real-world time.
+- Controls whether gravestone age is measured through the amount of ticks that have passed on the server,
+  or through real-world time.
 - Gravestone age will still increase when the server is closed if it is measured through real time.
 - Gravestone age can be slightly inaccurate due to lag if it is measured through server ticks.
 - If you're editing the config file manually, the accepted values are `REAL_TIME` and `TICKS`.
+
+**Aesthetic Decay** - (true/false)
+- Toggles whether gravestone decay does not have gameplay affects.
+- For example, when enabled gravestones will not break and the Experience Decay config will have no effect.
 
 ### Experience Configs
 **Store Experience** - (true/false)
@@ -38,14 +44,20 @@ For an explanation of Gravestone decay, see the [decay](https://github.com/Pneum
 - Controls how much experience is kept on death.
 - Can be set to 100%, 75%, 66%, 50%, 33%, 25%, and "Vanilla".
 - If set to "Vanilla", you keep 7 XP points (the amount needed to go from level 0 to level 1) per level you reached.
-- If you're editing the config file manually, the accepted values are `ALL`, `THREE_QUARTERS`, `TWO_THIRDS`, `HALF`, `ONE_THIRD`, `ONE_QUARTER`, and `VANILLA`.
+- If you're editing the config file manually, the accepted values are
+  `ALL`, `THREE_QUARTERS`, `TWO_THIRDS`, `HALF`, `ONE_THIRD`, `ONE_QUARTER`, and `VANILLA`.
 
 **Experience Decay** - (true/false)
 - Toggles whether experience is lost with each decay stage.
-- If enabled, the experience saved in the gravestone (as determined by the Experience Kept config) is divided by the decay stage of the gravestone on collection.
+- If enabled, the experience saved in the gravestone (as determined by the Experience Kept config)
+  is divided by the decay stage of the gravestone on collection.
   - At stage 1, experience/1 = 100%
   - At stage 2, experience/2 = 50%
   - At stage 3, experience/3 = 30%
+
+**Drop Experience** - (true/false)
+- Toggles whether experience is dropped on the ground as orbs on collection or given directly to the player.
+- If given directly to the player, Mending enchanted items will not take any of the recovered XP.
 
 ### Multiplayer Configs
 These configs primarily affect multiplayer gameplay, but still have some impacts in singleplayer.
@@ -61,13 +73,19 @@ These configs primarily affect multiplayer gameplay, but still have some impacts
 **Broadcast Coordinates** - (true/false)
 - Toggles whether players can see the coordinates of a gravestone in chat when a player dies.
 
-### Uncategorized Configs
+### Miscellaneous Configs
 **Aesthetic Gravestones** - (true/false)
 - Toggles whether aesthetic gravestones are obtainable.
 
 **Spawn Skeletons** - (true/false)
 - Toggles whether gravestones periodically spawn skeletons when their owner is nearby.
-- For a more detailed explanation see the [gravestone skeletons](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features#gravestone-skeletons) section of the features page.
+- For a more detailed explanation see the [gravestone skeletons](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features#gravestone-skeletons)
+  section of the features page.
+
+**Show Heads** - (true/false)
+- Toggles whether dead player's heads are visible at the feet of gravestones.
+- Is a client-side configuration.
+- Does not affect aesthetic gravestones.
 
 **Time Format** - (see below)
 - Controls what format the death dates on Gravestones are shown in.
