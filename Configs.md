@@ -6,7 +6,7 @@ However, if you need to manually edit the config file, this page has the values 
 
 Some of these configs require server reloads or restarts when changed.
 
-### Decay Configs
+## Decay Configs
 For an explanation of Gravestone decay, see the [decay](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features#decay)
 section of the features page.
 
@@ -32,7 +32,7 @@ section of the features page.
 - Toggles whether gravestone decay does not have gameplay affects.
 - For example, when enabled gravestones will not break and the Experience Decay config will have no effect.
 
-### Experience Configs
+## Experience Configs
 **Store Experience** - (true/false)
 - Toggles whether gravestones store player experience.
 - Other experience configs have no effect if this is disabled.
@@ -59,7 +59,7 @@ section of the features page.
 - Toggles whether experience is dropped on the ground as orbs on collection or given directly to the player.
 - If given directly to the player, Mending enchanted items will not take any of the recovered XP.
 
-### Multiplayer Configs
+## Multiplayer Configs
 These configs primarily affect multiplayer gameplay, but still have some impacts in singleplayer.
 
 **Owner-Only Access** - (true/false)
@@ -73,7 +73,7 @@ These configs primarily affect multiplayer gameplay, but still have some impacts
 **Broadcast Coordinates** - (true/false)
 - Toggles whether players can see the coordinates of a gravestone in chat when a player dies.
 
-### Miscellaneous Configs
+## Miscellaneous Configs
 **Aesthetic Gravestones** - (true/false)
 - Toggles whether aesthetic gravestones are obtainable.
 

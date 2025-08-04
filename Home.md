@@ -2,7 +2,7 @@ This is up-to-date as of Version 1.1.5
 
 # Welcome to the Gravestones Wiki!
 
-### About
+## About
 Gravestones adds blocks which store your items on death.
 
 It's a fairly standard grave mod, but with nicer, vanilla-style textures,
@@ -26,7 +26,7 @@ for instructions on how to use the mod's commands.**
 If you find any bugs, have any suggestions, or notice any issues with the Wiki,
 please create an [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
-### Compatibility
+## Compatibility
 Gravestones has built-in support for Trinkets, Accessories (when the Trinkets Compat Layer is used),
 several mods with Soulbound enchantments, and Spelunkery's recovery compass changes.
 More mods will be added in the future, if you have any specific requests please create an
@@ -39,7 +39,7 @@ Please create an issue report if you find an unsupported mod!
 If you have datapack or mod knowledge, you can add support for mods yourself!
 See the Developers section below for more information.
 
-### Developers
+## Developers
 Gravestones has been designed to make adding support for other mods as easy as possible.
 For very simple features, it's possible to players to add support themselves if they have some basic datapack knowledge,
 and several events exist as well as the gravestone data type system exist for more complex situations.
@@ -47,7 +47,7 @@ and several events exist as well as the gravestone data type system exist for mo
 See the [developers page](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Developers)
 for more detailed information.
 
-### Translations
+## Translations
 | Language            | Status     |
 |---------------------|------------|
 | English             | Up-to-date |
@@ -66,5 +66,5 @@ Create a copy of the `en_us.json` file
 and rename it to the appropriate locale code (viewable on the [Minecraft Wiki](https://minecraft.wiki/w/Language)).
 Then simply go through all the English phrases and translate them.
 
-### Dependencies
+## Dependencies
 Gravestones depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t).
