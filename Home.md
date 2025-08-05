@@ -11,9 +11,6 @@ extra config options to help tailor the mod to specific servers, and the option 
 The mod also features an optional Gravestone Decay mechanic,
 for players that find having their items be completely safe to be too easy.
 
-At the time of writing, Gravestones has built-in support for Trinkets,
-several Soulbound enchantment mods, and Spelunkery's recovery compass changes.
-
 **See the [features page](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features)
 for details about the mod's features, including Gravestone Decay.**
 
@@ -29,6 +26,7 @@ please create an [issue report](https://github.com/PneumonoIsNotAvailable/Graves
 ## Compatibility
 Gravestones has built-in support for Trinkets, Accessories (when the Trinkets Compat Layer is used),
 several mods with Soulbound enchantments, and Spelunkery's recovery compass changes.
+
 More mods will be added in the future, if you have any specific requests please create an
 [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
