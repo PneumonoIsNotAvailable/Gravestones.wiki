@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.1.5
+This is up-to-date as of Version 1.1.6
 
 # Welcome to the Gravestones Wiki!
 
