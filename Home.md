@@ -39,7 +39,7 @@ See the Developers section below for more information.
 
 ## Developers
 Gravestones has been designed to make adding support for other mods as easy as possible.
-For very simple features, it's possible to players to add support themselves if they have some basic datapack knowledge,
+For very simple features, it's possible for players to add support themselves if they have some basic datapack knowledge,
 and several events as well as the gravestone data type system exist for more complex situations.
 
 See the [developers page](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Developers)
