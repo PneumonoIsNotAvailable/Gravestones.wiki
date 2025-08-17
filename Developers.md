@@ -19,7 +19,7 @@ it may be necessary for Gravestones to skip it.
 In this case, developers can add it to the item tag `gravestones:skips_gravestones`,
 which makes gravestones ignore those items entirely, and lets them act as if the mod is not installed.
 
-There is also a `gravestones:skips_gravestones` enchantment tag in minecraft versions above 1.21.1,
+There is also a `gravestones:skips_gravestones` enchantment tag in minecraft versions above and including 1.21.1,
 for if an enchantment is what determines the item needing to be skipped.
 
 ### Irreplaceability
@@ -27,7 +27,7 @@ Gravestones has a `gravestones:gravestone_irreplaceable` block tag,
 which prevents blocks in it from being replaced by Gravestones.
 
 Gravestones automatically checks that blocks have a hardness above 0 and a blast resistance under 3600000.
-If modded blocks already fulfil one of those criteria, this tag is not needed.
+If modded blocks already fulfill one of those criteria, this tag is not needed.
 
 # Mod-Specific Compat Features
 
@@ -58,28 +58,28 @@ See the [Releases](https://github.com/PneumonoIsNotAvailable/Gravestones/release
 Gravestones adds several events to help change behavior where necessary.
 
 ### InsertGravestoneItemCallback
-Allows running code for each item inserted into a gravestone.
-Returning `true` skips that item.
+Allows running code for each item stack inserted into a gravestone.
+Returning `true` skips the item stack.
 
 The `gravestones:skips_gravestones` tags should be used instead of this where possible.
 
 ### CancelGravestonePlacementCallback
 Allows gravestone placement to be cancelled under certain conditions.
-Returning `true` cancels placement.
+Returning `true` cancels placement, causing items to be dropped on the floor like in vanilla.
 
 ### GravestonePlacedCallback
 Allows running code after the gravestone is placed.
 
 ### PositionValidationCallback
-Allows blocking gravestones from being placed in certain invalid positions.
+Allows blocking gravestones from being placed in certain invalid positions or replacing certain blocks.
 Returning `false` marks the position as invalid.
 
 The `gravestones:gravestone_irreplaceable` block tag should be used instead of this where possible.
 If a large area (e.g. a structure or dimension) is invalid, `RedirectGravestonePostionCallback` should be used instead.
 
 ### RedirectGravestonePositionCallback
-Allows changing where gravestones are placed under certain conditions.
-Returning a position redirects the gravestone placement to a different location,
+Allows changing where gravestones are placed under certain conditions, including placing them in a different dimension.
+Returning a `GlobalPos` redirects the gravestone placement to a different location,
 and returning `null` falls back to further processing.
 
 ## Gravestone Data Types
@@ -87,6 +87,8 @@ If a mod adds custom slots, or some other data that should be stored in a graves
 a `GravestoneDataType` can be used and should be registered with `GravestonesApi.registerDataType`.
 
 In versions for 1.20.1 and 1.21.1, these methods use `NbtCompound` rather than `ReadView` and `WriteView`.
+When serializing data to an `NbtElement`, remember not to use `NbtOps.INSTANCE` directly,
+or any data that uses dynamic registries (e.g. enchantments) will fail to serialize.
 
 Gravestone data types must override 3 methods:
 - `writeData(WriteView, PlayerEntity)` is called when a new grave is created.
