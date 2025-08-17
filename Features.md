@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.6
+Up-to-date as of version 1.1.7
 
 # Features
 
