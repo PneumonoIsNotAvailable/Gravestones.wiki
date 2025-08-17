@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.1.6
+This is up-to-date as of Version 1.1.7
 
 # Welcome to the Gravestones Wiki!
 
@@ -24,9 +24,8 @@ If you find any bugs, have any suggestions, or notice any issues with the Wiki,
 please create an [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
 ## Compatibility
-Gravestones has built-in support for Trinkets, Accessories (when the Trinkets Compat Layer is used),
-several mods with Soulbound enchantments, and Spelunkery's recovery compass changes.
-
+Gravestones has built-in support for Trinkets, Accessories, several mods with Soulbound enchantments,
+and Spelunkery's recovery compass changes.
 More mods will be added in the future, if you have any specific requests please create an
 [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
@@ -39,8 +38,9 @@ See the Developers section below for more information.
 
 ## Developers
 Gravestones has been designed to make adding support for other mods as easy as possible.
-For very simple features, it's possible for players to add support themselves if they have some basic datapack knowledge,
-and several events as well as the gravestone data type system exist for more complex situations.
+For simple features, such as items or enchantments that do something special on death,
+it's easy for players to add support themselves if they know how to use datapack tags.
+Several events as well as the gravestone data type system exist for more complex situations that require actual code.
 
 See the [developers page](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Developers)
 for more detailed information.
