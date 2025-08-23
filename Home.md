@@ -46,14 +46,14 @@ See the [developers page](https://github.com/PneumonoIsNotAvailable/Gravestones/
 for more detailed information.
 
 ## Translations
-| Language            | Status     |
-|---------------------|------------|
-| English             | Maintained |
-| LOLCAT              | Maintained |
-| Pirate Speak        | Maintained |
-| Ukrainian           | Up-to-date |
-| Traditional Chinese | Outdated   |
-| Simplified Chinese  | Outdated   |
+| Language            | Status     | Notes                                              |
+|---------------------|------------|----------------------------------------------------|
+| English             | Maintained |                                                    |
+| LOLCAT              | Maintained |                                                    |
+| Pirate Speak        | Maintained |                                                    |
+| Ukrainian           | Incomplete | Some config menu elements have not been translated |
+| Traditional Chinese | Outdated   |                                                    |
+| Simplified Chinese  | Outdated   |                                                    |
 
 Only English and the English-based joke languages will be consistently maintained,
 since they're all I'm able to translate myself.
@@ -65,6 +65,10 @@ Create a copy of the `en_us.json` file
 [here](https://github.com/PneumonoIsNotAvailable/Gravestones/blob/master/src/main/resources/assets/gravestones/lang/en_us.json),
 and rename it to the appropriate locale code (viewable on the [Minecraft Wiki](https://minecraft.wiki/w/Language)).
 Then simply go through all the English phrases and translate them.
+
+Please do the same for
+[PneumonoCore](https://github.com/PneumonoIsNotAvailable/PneumonoCore/blob/master/src/main/resources/assets/pneumonocore/lang/en_us.json),
+since Gravestones' config menu uses it, and without it the config menu will only be partially translated.
 
 ## Dependencies
 Gravestones depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t).
