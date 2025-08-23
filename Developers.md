@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.7
+Up-to-date as of version 1.1.8
 
 # Developers
 This page contains information for datapack/modpack/mod developers about how to make their projects compatible with Gravestones.
