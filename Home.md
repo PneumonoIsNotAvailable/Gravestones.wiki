@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.1.7
+This is up-to-date as of Version 1.1.8
 
 # Welcome to the Gravestones Wiki!
 
@@ -48,14 +48,16 @@ for more detailed information.
 ## Translations
 | Language            | Status     |
 |---------------------|------------|
-| English             | Up-to-date |
-| LOLCAT              | Up-to-date |
-| Pirate Speak        | Up-to-date |
+| English             | Maintained |
+| LOLCAT              | Maintained |
+| Pirate Speak        | Maintained |
+| Ukrainian           | Up-to-date |
 | Traditional Chinese | Outdated   |
 | Simplified Chinese  | Outdated   |
 
-Only English and the English-based joke languages are consistently kept up-to-date,
+Only English and the English-based joke languages will be consistently maintained,
 since they're all I'm able to translate myself.
+Other languages may be kept up-to-date by volunteers, but there is no guarantee that they will stay that way.
 
 If you're able to translate Gravestones into a different language,
 please create a [pull request](https://github.com/PneumonoIsNotAvailable/Gravestones/pulls) and do so!
