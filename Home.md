@@ -46,14 +46,14 @@ See the [developers page](https://github.com/PneumonoIsNotAvailable/Gravestones/
 for more detailed information.
 
 ## Translations
-| Language            | Status     | Notes                                              |
-|---------------------|------------|----------------------------------------------------|
-| English             | Maintained |                                                    |
-| LOLCAT              | Maintained |                                                    |
-| Pirate Speak        | Maintained |                                                    |
-| Ukrainian           | Incomplete | Some config menu elements have not been translated |
-| Traditional Chinese | Outdated   |                                                    |
-| Simplified Chinese  | Outdated   |                                                    |
+| Language            | Status     | Credit                  | Notes                                              |
+|---------------------|------------|-------------------------|----------------------------------------------------|
+| English             | Maintained | Pneumono_               |                                                    |
+| LOLCAT              | Maintained | Pneumono_               |                                                    |
+| Pirate Speak        | Maintained | Pneumono_               |                                                    |
+| Ukrainian           | Incomplete | StarmanMine142          | Some config menu elements have not been translated |
+| Simplified Chinese  | Outdated   | EastMonster             |                                                    |
+| Traditional Chinese | Outdated   | yichifauzi, EastMonster |                                                    |
 
 Only English and the English-based joke languages will be consistently maintained,
 since they're all I'm able to translate myself.
