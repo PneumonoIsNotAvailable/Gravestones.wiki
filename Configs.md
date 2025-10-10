@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.8
+Up-to-date as of version 1.2.0
 
 # Configs
 It's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
@@ -81,6 +81,14 @@ These configs primarily affect multiplayer gameplay, but still have some impacts
 - Toggles whether gravestones periodically spawn skeletons when their owner is nearby.
 - For a more detailed explanation see the [gravestone skeletons](https://github.com/PneumonoIsNotAvailable/Gravestones/wiki/Features#gravestone-skeletons)
   section of the features page.
+
+**Spawn Gravestones in Creative** - (true/false)
+- Toggles whether gravestones will be placed for Creative Mode players.
+
+**Spawn Gravestones with Keep Inventory** - (true/false)
+- Toggles whether gravestones will be placed if Keep Inventory is enabled.
+- This primarily exists for compat with mods that change Keep Inventory.
+- If this config is set to true, Gravestones will still take items from the player inventory, effectively nullifying Keep Inventory.
 
 **Show Heads** - (true/false)
 - Toggles whether dead player's heads are visible at the feet of gravestones.
