@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.8
+Up-to-date as of version 1.2.0
 
 # Commands
 All of Gravestones' commands branch from `/gravestones`.
