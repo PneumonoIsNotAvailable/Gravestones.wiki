@@ -1,4 +1,4 @@
-Up-to-date as of version 1.1.8
+Up-to-date as of version 1.2.0
 
 # Developers
 This page contains information for datapack/modpack/mod developers about how to make their projects compatible with Gravestones.
@@ -38,16 +38,16 @@ The documentation in the mod itself goes into more detail and is likely more up-
 
 ### Adding Gravestones Support
 To add support for Gravestones you first need to add it to your project.
-Add jitpack to your repositories in your `build.gradle`, and then add Gravestones to your dependencies.
+Add Modrinth Maven to your repositories in your `build.gradle`, and then add Gravestones to your dependencies.
 ```
 repositories {
 	maven {
-		url "https://jitpack.io"
+		url "https://api.modrinth.com/maven"
 	}
 }
 
 dependencies {
-	modImplementation "com.github.PneumonoIsNotAvailable:Gravestones:${project.gravestones_version}"
+	modImplementation "maven.modrinth:pneumono_gravestones:${project.gravestones_version}"
 }
 ```
 Make sure to replace the gravestones version or add `gravestones_version` to `gradle.properties`.
@@ -70,6 +70,9 @@ Returning `true` cancels placement, causing items to be dropped on the floor lik
 ### GravestonePlacedCallback
 Allows running code after the gravestone is placed.
 
+### GravestoneCollectedCallback
+Allows running code after the gravestone is collected.
+
 ### PositionValidationCallback
 Allows blocking gravestones from being placed in certain invalid positions or replacing certain blocks.
 Returning `false` marks the position as invalid.
@@ -86,21 +89,20 @@ and returning `null` falls back to further processing.
 If a mod adds custom slots, or some other data that should be stored in a gravestone,
 a `GravestoneDataType` can be used and should be registered with `GravestonesApi.registerDataType`.
 
-In versions for 1.20.1 and 1.21.1, these methods use `NbtCompound` rather than `ReadView` and `WriteView`.
-When serializing data to an `NbtElement`, remember not to use `NbtOps.INSTANCE` directly,
-or any data that uses dynamic registries (e.g. enchantments) will fail to serialize.
+When serializing data to an `NbtElement`, remember to use the `DynamicOps` instance provided
+rather than using `NbtOps.INSTANCE` directly, or any data that uses dynamic registries (e.g. enchantments) will fail to serialize.
 
 Gravestone data types must override 3 methods:
-- `writeData(WriteView, PlayerEntity)` is called when a new grave is created.
-    - It should take the relevant data from the player and save it using the `WriteView`.
+- `writeData(NbtCompound, PlayerEntity)` is called when a new grave is created.
+    - It should take the relevant data from the player and save it to the `NbtCompound`.
     - Vanilla inventory dropping still occurs after this is called,
       which means items/data should be removed from the player to prevent duplication.
     - If items are being saved, make sure to skip saving and removal of any items for which
       `GravestonesApi.shouldSkipItem(PlayerEntity, ItemStack)` returns true
-- `onBreak(ReadView, World, BlockPos, int)` is called when a gravestone is broken, except for when it is collected normally.
-    - It should read the previously saved data using the `ReadView`, and drop the contents on the floor.
-- `onCollect(ReadView, PlayerEntity, int)` is called when a gravestone is collected by a player.
-    - It should read the previously saved data using the `ReadView`, and return the contents to the player.
+- `onBreak(NbtCompound, World, BlockPos, int)` is called when a gravestone is broken, except for when it is collected normally.
+    - It should read the previously saved data using the `NbtCompound`, and drop the contents on the floor.
+- `onCollect(NbtCompound, PlayerEntity, int)` is called when a gravestone is collected by a player.
+    - It should read the previously saved data using the `NbtCompound`, and return the contents to the player.
     - Where possible, contents should be put back in the same slot (or equivalent) as they were when the owner died.
     - The player collecting the gravestone might not be its owner,
       if Owner-Only Access is disabled in the configs or if commands have been used.
