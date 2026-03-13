@@ -1,8 +1,9 @@
-Up-to-date as of version 1.2.0
+Up-to-date as of version 1.2.10
 
 # Configs
-It's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
-However, if you need to manually edit the config file, this page has the values used.
+In singleplayer, it's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
+However, on servers, you need to manually edit the config file.
+It's stored in the fabric config folder and named `gravestones.json`.
 
 Some of these configs require server reloads or restarts when changed.
 
