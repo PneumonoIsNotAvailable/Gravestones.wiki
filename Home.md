@@ -1,4 +1,4 @@
-This is up-to-date as of Version 1.2.0
+This is up-to-date as of Version 1.3.0
 
 # Welcome to the Gravestones Wiki!
 
@@ -24,13 +24,14 @@ If you find any bugs, have any suggestions, or notice any issues with the Wiki,
 please create an [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
 ## Compatibility
-Gravestones has built-in support for Trinkets, Accessories, several mods with Soulbound enchantments,
-and Spelunkery's recovery compass changes.
-More mods will be added in the future, if you have any specific requests please create an
+Gravestones has built-in support for Trinkets, Accessories, Backpacked, Galosphere, Spelunkery, Resource Backpacks,
+and several mods with Soulbound enchantments. A number of other mods have also added their own support for this one.
+
+More mods will be added in the future, as people request them. If you have any specific requests, please create an
 [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
-There isn't a way to have Gravestones work for every Soulbound enchantment,
-so support has to be individually added for each mod that adds one.
+There isn't a way to have Gravestones work for every Soulbound enchantment universally,
+so support has to be individually added for each mod.
 Please create an issue report if you find an unsupported mod!
 
 If you have datapack or mod knowledge, you can add support for mods yourself!
@@ -46,18 +47,19 @@ See the [developers page](https://github.com/PneumonoIsNotAvailable/Gravestones/
 for more detailed information.
 
 ## Translations
-| Language            | Status        | Credit                  | Notes                                              |
-|---------------------|---------------|-------------------------|----------------------------------------------------|
-| English             | Maintained    | Pneumono_               |                                                    |
-| LOLCAT              | Maintained    | Pneumono_               |                                                    |
-| Pirate Speak        | Maintained    | Pneumono_               |                                                    |
-| Russian             | Complete      | FO13E                   |                                                    |
-| Ukrainian           | Incomplete    | StarmanMine142          | Some config menu elements have not been translated |
-| Simplified Chinese  | Very Outdated | EastMonster             |                                                    |
-| Traditional Chinese | Very Outdated | yichifauzi, EastMonster |                                                    |
+| Language             | Status          | Credit              | Notes                            |
+|----------------------|-----------------|---------------------|----------------------------------|
+| English              | Maintained      | Pneumono            |                                  |
+| LOLCAT               | Maintained      | Pneumono            |                                  |
+| Pirate Speak         | Maintained      | Pneumono            |                                  |
+| Brazilian Portuguese | Mostly complete | JulioAzvd           | Missing 'Damage to Break' config |
+| Russian              | Mostly complete | FO13E               | Missing several configs          |
+| Ukrainian            | Mostly complete | StarmanMine142      | Missing several configs          |
+| Simplified Chinese   | Outdated        | EastMonster         |                                  |
+| Traditional Chinese  | Outdated        | dirtTW, EastMonster |                                  |
 
-Only English and the English-based joke languages will be consistently maintained,
-since they're all I'm able to translate myself.
+Only English and the English-based joke languages are guaranteed to be up-to-date,
+since they're the only ones I'm able to translate myself.
 Other languages may be kept up-to-date by volunteers, but there is no guarantee that they will stay that way.
 
 If you're able to translate Gravestones into a different language,

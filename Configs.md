@@ -1,4 +1,4 @@
-Up-to-date as of version 1.2.10
+This is up-to-date as of Version 1.3.0
 
 # Configs
 In singleplayer, it's recommended to use the in-game config menu, accessible through [Mod Menu](https://modrinth.com/project/mOgUt4GM).
@@ -18,8 +18,8 @@ section of the features page.
 - Toggles whether gravestones decay as a result of time passing.
 
 **Decay Time** - (time)
-- Controls how long it takes for a gravestone to decay by 1 stage.
-- It will take 3x this amount of time for a gravestone to fully break.
+- Controls how long it takes for a gravestone to take 1 unit of damage.
+- It will take this amount of time multiplied by the Damage to Break (see below config) for a gravestone to fully break.
 - If you're editing the config file manually, the time is measured in ticks.
 
 **Decay Time Type** - (ticks/real time)
@@ -28,6 +28,10 @@ section of the features page.
 - Gravestone age will still increase when the server is closed if it is measured through real time.
 - Gravestone age can be slightly inaccurate due to lag if it is measured through server ticks.
 - If you're editing the config file manually, the accepted values are `REAL_TIME` and `TICKS`.
+
+**Damage to Break** - (number)
+- Controls how many units of damage a gravestone can take before breaking.
+- If you're editing the config file manually, the accepted values are any whole number from 1 to 20.
 
 **Aesthetic Decay** - (true/false)
 - Toggles whether gravestone decay does not have gameplay affects.
@@ -54,7 +58,8 @@ section of the features page.
   is divided by the decay stage of the gravestone on collection.
   - At stage 1, experience/1 = 100%
   - At stage 2, experience/2 = 50%
-  - At stage 3, experience/3 = 30%
+  - At stage 3, experience/3 = 33%
+  - And so on
 
 **Drop Experience** - (true/false)
 - Toggles whether experience is dropped on the ground as orbs on collection or given directly to the player.

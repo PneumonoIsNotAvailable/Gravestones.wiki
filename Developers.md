@@ -1,4 +1,4 @@
-Up-to-date as of version 1.2.2
+This is up-to-date as of Version 1.3.0
 
 # Developers
 This page contains information for datapack/modpack/mod developers about how to make their projects compatible with Gravestones.
@@ -23,6 +23,7 @@ Gravestones adds several tags that make compat with some mods possible using onl
 
 The item and enchantment tags `gravestones:skips_gravestones`
 can be used to skip certain items or items with certain enchantments.
+Enchantment tags do not work in some older versions.
 
 The block tag `gravestones:gravestone_irreplaceable`
 can be used to prevent certain blocks from being replaced by Gravestones.
@@ -37,6 +38,9 @@ but this can be used as a general guide for what features are available.
 
 `GravestonesAPIUsages` contains several callback listeners and two gravestone data types used by Gravestones itself,
 which can be used as examples.
+
+As of 1.3.0, in preparation for the discontinuation of Yarn mappings,
+the mod has migrated to Mojang mappings, and so this wiki now uses names from 1.21.11 Mojang mappings.
 
 ## Adding Gravestones Support
 To add support for Gravestones you first need to add it to your project.
@@ -60,32 +64,39 @@ You can see what the latest version is on Modrinth:
 [Gravestones](https://modrinth.com/mod/pneumono_gravestones/versions),
 [PneumonoCore](https://modrinth.com/mod/pneumono_core/versions)
 
+## Skipped Enchantments
+
+A "Skipped Enchantment" can be registered using `GravestonesApi.addSkippedEnchantment`.
+This functions identically to adding it to the `gravestones:skips_gravestones` tag,
+but will work even in versions where enchantment tags are not supported.
+Enchantment tags should be used instead of this where possible.
+
 ## Gravestone Data Types
 If a mod adds custom slots, or some other data that should be stored in a gravestone,
 a `GravestoneDataType` can be used and should be registered with `GravestonesApi.registerDataType`.
 
-When serializing data to an `NbtElement`, remember to use the `DynamicOps` instance provided
+When serializing data to an `Tag`, remember to use the `DynamicOps` instance provided
 rather than using `NbtOps.INSTANCE` directly, or any data that uses dynamic registries (e.g. enchantments) will fail to serialize.
 
 Gravestone data types must override 3 methods:
-- `writeData(NbtCompound, PlayerEntity)` is called when a new grave is created.
-    - It should take the relevant data from the player and save it to the `NbtCompound`.
+- `writeData(CompoundTag, Player)` is called when a new grave is created.
+    - It should take the relevant data from the player and save it to the `CompoundTag`.
     - Vanilla/modded inventory dropping still occurs after this is called,
       which means items/data must be removed from the player to prevent duplication.
     - If items are being saved, make sure to call `GravestonesApi.onInsertItem`,
       and to skip saving and removal of any items for which `GravestonesApi.shouldSkipItem` returns true.
-      - `GravestonesApi.onInsertItem(PlayerEntity, ItemStack, Identifier)`
+      - `GravestonesApi.onInsertItem(Player, ItemStack, Identifier)`
         should be used whenever the item has been taken from a distinct slot.
         This allows other mods to skip items based on specific slots.
-- `onBreak(NbtCompound, World, BlockPos, int)` is called when a gravestone is broken, except for when it is collected normally.
-    - It should read the previously saved data using the `NbtCompound`, and drop the contents on the floor.
+- `onBreak(CompoundTag, Level, BlockPos, int)` is called when a gravestone is broken, except for when it is collected normally.
+    - It should read the previously saved data using the `CompoundTag`, and drop the contents on the floor if applicable.
     - If experience is involved, `GravestonesApi.getDecayedExperience` should be used,
       so that Gravestones' experience-related configs still function as intended.
-- `onCollect(NbtCompound, PlayerEntity, int)` is called when a gravestone is collected by a player.
-    - It should read the previously saved data using the `NbtCompound`, and return the contents to the player.
+- `onCollect(CompoundTag, Player, int)` is called when a gravestone is collected by a player.
+    - It should read the previously saved data using the `CompoundTag`, and return the contents to the player.
     - If experience is involved, `GravestonesApi.getDecayedExperience` should be used,
       so that Gravestones' experience-related configs still function as intended.
-    - Where possible, contents should be put back in the same slot (or equivalent) as they were when the owner died.
+    - If applicable, contents should be put back in the same slot (or equivalent) as they were when the owner died.
     - Remember that the player collecting the gravestone might not be its owner,
       depending on configs or if commands have been used.
 
