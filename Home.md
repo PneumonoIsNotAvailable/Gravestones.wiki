@@ -27,6 +27,9 @@ please create an [issue report](https://github.com/PneumonoIsNotAvailable/Graves
 Gravestones has built-in support for Trinkets, Accessories, Backpacked, Galosphere, Spelunkery, Resource Backpacks,
 and several mods with Soulbound enchantments. A number of other mods have also added their own support for this one.
 
+If you are using Accessories and Trinkets together, make sure to also install Accessories Compat Layer,
+or Trinkets items will not be placed into gravestones correctly.
+
 More mods will be added in the future, as people request them. If you have any specific requests, please create an
 [issue report](https://github.com/PneumonoIsNotAvailable/Gravestones/issues).
 
