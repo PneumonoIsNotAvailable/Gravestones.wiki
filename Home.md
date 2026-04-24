@@ -77,4 +77,4 @@ Please do the same for
 since Gravestones' config menu uses it, and without it the config menu will only be partially translated.
 
 ## Dependencies
-Gravestones depends on my core mod, [PneumonoCore](https://modrinth.com/project/ZLKQjA7t).
+Gravestones depends on [PneumonoCore](https://modrinth.com/project/ZLKQjA7t).
