@@ -10,11 +10,11 @@ All of Gravestones' commands branch from `/gravestones`.
 - `/gravestones getuuid <player>`
   - Returns the UUID of the player. Useful for navigating recorded death files.
 - `/gravestones deaths view <death>`
-  - Returns the contents that were saved to a gravestone during a specific, as NBT data.
+  - Returns the contents that were saved to a gravestone during a specific death, as NBT data.
   - `<death>` refers to a file location in the format `<UUID>/<time of death>.dat`.
-    - This is autofilled, so manually looking at the folder is not required.
+    - This is autofilled, so manually looking at the folder is not required unless you are using console directly.
 - `/gravestones deaths recover <death> <player>`
   - Gives the contents that were saved to a gravestone during a specific death to the player specified.
   - `<death>` refers to a file location in the format `<UUID>/<time of death>.dat`.
-      - This is autofilled, so manually looking at the folder is not required.
+    - This is autofilled, so manually looking at the folder is not required unless you are using console directly.
   - `<player>` is optional, if not entered the contents will be given to the player executing the command.
